@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background: linear-gradient(135deg, #ffe0ef 0%, #ffc1e3 50%, #ffd9ec 100%);
+    background-attachment: fixed;
+    color: #4a1235;
+  }
+}
+
+@layer components {
+  .btn-pop {
+    @apply inline-block bg-bubblegum text-white font-bold px-6 py-3 rounded-full shadow-pop hover:translate-y-1 hover:shadow-none transition-all border-4 border-white;
+  }
+  .card {
+    @apply bg-white/80 backdrop-blur rounded-3xl border-4 border-white shadow-lg p-6;
+  }
+  .wobble {
+    animation: wobble 3s ease-in-out infinite;
+    display: inline-block;
+  }
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.float { animation: float 4s ease-in-out infinite; }
